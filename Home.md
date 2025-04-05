@@ -1,16 +1,4 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../images/ClearLogoInv.png">
-    <img alt="Kotlin Educational Logo" src="../images/ClearLogoInv.png">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../images/Wiki.png">
-    <img alt="Kotlin Educational Logo" src="../images/Wiki.png">
-  </picture>
-</div>
+![](https://github.com/khnychenkoav/KotlinEducational/blob/master/images/Wiki.png)
 
 # Kotlin Educational — GitHub Wiki 🧠
 
@@ -65,11 +53,4 @@ Already familiar with Kotlin?
 - 💡 Found an issue or typo? Create an issue!
 - 📧 Contact: [[khnartem@gmail.com](mailto:khnartem@gmail.com)](mailto:khnartem@gmail.com)
 
----
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../images/EndingLow.png">
-    <img alt="Kotlin Educational Banner" src="../images/EndingLow.png">
-  </picture>
-</div>
+![](https://github.com/khnychenkoav/KotlinEducational/blob/master/images/EndingLow.png)
